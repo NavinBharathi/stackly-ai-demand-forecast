@@ -1,0 +1,22 @@
+[
+    {
+        "username": "navin",
+        "email": "navinbharathi2122@gmail.com",
+        "password": "$2b$12$ZOQMYcMM6qKtVhKx2UlkGukaC/ufUW/dD0riHjAB9BmaCSgt0r6PS"
+    },
+    {
+        "username": "bharathi",
+        "email": "bharathi2122@gmail.com",
+        "password": "$2b$12$PRtf3LQDNKn5DuwYaQJkHe5.FlQCaN1aCDYOUb2aCn8B9QDUK3YKa"
+    },
+    {
+        "username": "adhi",
+        "email": "adhi2122@gmail.com",
+        "password": "$2b$12$PulVCBCvfPem.Z1BBdZxV.BY1SAU6QmtwB3CkQBtMM/2dJS76O6ES"
+    },
+    {
+        "username": "adhi",
+        "email": "adhi@gmail.com",
+        "password": "$2b$12$6YqJD3mVkjxDIIEKCeR/Zu36CT7Yq0Wvl9xJRbkPJf5N2dv7dmsJO"
+    }
+]
